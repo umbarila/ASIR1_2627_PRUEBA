@@ -1,0 +1,95 @@
+<!doctype html><html lang="es"><head><title>Reservas | La Última Hoguera</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="La Última Hoguera, cantina orbital y refugio de frontera en Malasaña. Celebra Nochevieja con nosotros.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head><body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-fire text-brasa me-2"></i>LA ÚLTIMA HOGUERA</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+   <ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link " href="index.html"><i class="bi bi-house me-1"></i>Inicio</a></li><li class="nav-item"><a class="nav-link " href="garito.html"><i class="bi bi-fire me-1"></i>El garito</a></li><li class="nav-item"><a class="nav-link " href="carta.html"><i class="bi bi-cup-straw me-1"></i>Carta</a></li><li class="nav-item"><a class="nav-link " href="nochevieja.html"><i class="bi bi-stars me-1"></i>Nochevieja</a></li>
+    <li class="nav-item ms-lg-3"><a class="btn btn-brasa btn-sm px-3 mt-2 mt-lg-0" href="reservas.html"><i class="bi bi-ticket-perforated me-1"></i>Conseguir entrada</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<main class="container section-space">
+ <div class="mb-5"><div class="eyebrow">Taquilla de frontera · 31 diciembre 2026</div><h1 class="display-4 text-oro fw-bold">Consigue tu pase</h1><p class="lead">Prepara tu billete para la última noche del año. Rellena el formulario y verás cómo se actualiza tu entrada.</p></div>
+ <div class="row g-4 align-items-start">
+  <div class="col-lg-7"><div class="panel p-4 p-lg-5">
+   <form id="formReserva">
+    <div class="row g-3">
+     <div class="col-md-6"><label class="form-label" for="nombre">Nombre y apellidos *</label><input class="form-control" id="nombre" required placeholder="Tu nombre"></div>
+     <div class="col-md-6"><label class="form-label" for="email">Correo electrónico *</label><input type="email" class="form-control" id="email" required placeholder="nombre@correo.com"></div>
+     <div class="col-md-7"><label class="form-label" for="tipo">Tipo de pase *</label><select class="form-select" id="tipo"><option value="completa">El Último Brindis · 65 €</option><option value="madrugada">Pase de Madrugada · 45 €</option><option value="vip">Campamento VIP (4 personas) · 320 €</option></select></div>
+     <div class="col-md-5"><label class="form-label" for="cantidad">Cantidad de pases *</label><input type="number" class="form-control" id="cantidad" min="1" max="10" value="2" required></div>
+     <div class="col-12"><label class="form-label" for="nota">Mensaje para la cantina (opcional)</label><textarea class="form-control" id="nota" rows="3" placeholder="¿Alguna petición especial?"></textarea></div>
+     <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="edad" required><label class="form-check-label small" for="edad">Confirmo que todos los asistentes son mayores de 18 años.</label></div></div>
+     <div class="col-12"><button class="btn btn-brasa btn-lg w-100" type="submit"><i class="bi bi-ticket-perforated me-2"></i>Generar mi pase</button></div>
+    </div>
+   </form>
+   <p class="small-note mt-3 mb-0">* Proyecto académico: el formulario genera una vista previa local. No realiza un cobro ni envía una reserva real.</p>
+  </div></div>
+  <div class="col-lg-5"><div class="ticket ticket-vintage shadow-lg">
+   <div class="ticket-main">
+    <div class="ticket-topline"><span>✦ LA ÚLTIMA HOGUERA ✦</span><span>31 DIC · 2026</span></div>
+    <div class="ticket-title"><span>GRAN NOCHE DE GALA</span><strong>EL ÚLTIMO<br>BRINDIS</strong><em>Una celebración entre estrellas y frontera</em></div>
+    <div class="ticket-rule"><span>✦</span></div>
+    <div class="ticket-holder-label">ESTE PASE PERTENECE A</div><h2 id="ticketNombre">VIAJERO ANÓNIMO</h2>
+    <div class="ticket-details"><div><span>MODALIDAD</span><strong id="ticketTipo">El Último Brindis</strong></div><div><span>PLAZAS</span><strong id="ticketCantidad">x2</strong></div></div>
+    <div class="ticket-total-line"><span>IMPORTE TOTAL</span><strong id="ticketTotal">130 €</strong></div>
+    <div class="ticket-bottomline"><span>CALLE DEL PEZ, 24 · MADRID</span><span>ACCESO +18</span></div>
+   </div>
+   <aside class="ticket-stub"><span class="stub-star">✦</span><span class="stub-vertical">PASE DE ENTRADA · 2026</span><span class="stub-number">N.º 003126</span><span class="stub-barcode"></span><span class="stub-small">CONSERVA TU PASE</span></aside>
+  </div>
+  <div class="panel p-3 mt-3"><h3 class="h5 text-oro">¿Necesitas ayuda?</h3><p class="small-note mb-0">Consulta el <a href="nochevieja.html">programa de la fiesta</a> o visita nuestra página de <a href="garito.html">ubicación</a>.</p></div>
+  </div>
+ </div>
+</main>
+<div class="modal fade" id="confirmacion" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-panel text-light"><div class="modal-header border-secondary"><h5 class="modal-title text-oro">¡Pase preparado!</h5><button class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>¡Nos vemos junto al fuego, <strong id="modalNombre" class="text-oro"></strong>!</p><p class="small-note mb-0">Esta es una demostración académica: no se ha enviado ningún correo ni se ha efectuado ningún pago.</p></div><div class="modal-footer"><button class="btn btn-brasa" data-bs-dismiss="modal">Perfecto</button></div></div></div></div>
+
+
+<!-- Acceso secundario a la cuenta atrás -->
+<div class="floating-tools" aria-label="Herramientas de la cantina">
+ <section class="countdown-widget" id="countdownWidget" aria-label="Cuenta atrás de Nochevieja">
+  <div class="saloon-gate" id="saloonGate">
+   <div class="gate-title"><i class="bi bi-fire me-1"></i> EL RELOJ DEL SALOON</div>
+   <p class="gate-hint">Abre las puertas para descubrir cuánto queda.</p>
+   <button class="saloon-doors" id="openCountdown" type="button" aria-label="Abrir las puertas del saloon y desbloquear la cuenta atrás">
+    <span class="door door-left"><span class="door-panel"></span><span class="door-handle"></span></span>
+    <span class="door door-right"><span class="door-panel"></span><span class="door-handle"></span></span>
+    <span class="door-star"><i class="bi bi-stars"></i></span>
+   </button>
+  </div>
+  <div class="countdown-content d-none" id="countdownContent" aria-live="polite">
+   <div class="countdown-heading"><span class="eyebrow">Cuenta atrás</span><button type="button" class="countdown-close" id="closeCountdown" aria-label="Volver a cerrar las puertas">×</button></div>
+   <div class="countdown-numbers" id="countdownNumbers">
+    <div><strong id="daysLeft">--</strong><span>DÍAS</span></div>
+    <div><strong id="hoursLeft">--</strong><span>HORAS</span></div>
+    <div><strong id="minutesLeft">--</strong><span>MIN</span></div>
+    <div><strong id="secondsLeft">--</strong><span>SEG</span></div>
+   </div>
+   <p class="countdown-foot mb-0" id="countdownMessage">Hasta que se encienda la última hoguera</p>
+  </div>
+ </section>
+</div>
+
+
+<footer class="py-4 mt-5">
+ <div class="container text-center">
+  <div class="text-oro fw-bold mb-2">LA ÚLTIMA HOGUERA</div>
+  <p class="small mb-2">Cantina Orbital & Refugio de Frontera · Calle del Pez, 24 · Malasaña, Madrid</p>
+  <div class="mb-3"><a href="index.html">Inicio</a><a href="garito.html">El garito</a><a href="carta.html">Carta</a><a href="nochevieja.html">Nochevieja</a><a href="reservas.html">Reservas</a></div>
+  <small>Un lugar para perderse un rato y encontrar buena compañía. · +18</small>
+ </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,87 @@
+<!doctype html><html lang="es"><head><title>Carta | La Última Hoguera</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="La Última Hoguera, cantina orbital y refugio de frontera en Malasaña. Celebra Nochevieja con nosotros.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head><body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-fire text-brasa me-2"></i>LA ÚLTIMA HOGUERA</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+   <ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link " href="index.html"><i class="bi bi-house me-1"></i>Inicio</a></li><li class="nav-item"><a class="nav-link " href="garito.html"><i class="bi bi-fire me-1"></i>El garito</a></li><li class="nav-item"><a class="nav-link active" href="carta.html"><i class="bi bi-cup-straw me-1"></i>Carta</a></li><li class="nav-item"><a class="nav-link " href="nochevieja.html"><i class="bi bi-stars me-1"></i>Nochevieja</a></li>
+    <li class="nav-item ms-lg-3"><a class="btn btn-brasa btn-sm px-3 mt-2 mt-lg-0" href="reservas.html"><i class="bi bi-ticket-perforated me-1"></i>Conseguir entrada</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<main class="container section-space">
+ <div class="row align-items-end g-3 mb-4"><div class="col-lg-8"><div class="eyebrow">Suministros de la cantina</div><h1 class="display-4 text-oro fw-bold">Carta & alquimia</h1><p class="lead mb-0">Sabores de frontera con un pequeño toque de otro mundo.</p></div><div class="col-lg-4 text-lg-end"><button class="btn btn-outline-gold" onclick="recomendarBebida()"><i class="bi bi-dice-5 me-2"></i>Que elija el cantinero</button></div></div>
+ <div id="recomendacion" class="alert bg-panel text-light border-warning d-none"><strong class="text-oro">La recomendación de la casa:</strong> <span id="recTexto"></span></div>
+ <ul class="nav nav-pills gap-2 mb-4" id="cartaTabs" role="tablist">
+  <li class="nav-item"><button class="nav-link active btn-outline-gold" data-bs-toggle="pill" data-bs-target="#cocteles" type="button">Cócteles orbitales</button></li>
+  <li class="nav-item"><button class="nav-link btn-outline-gold" data-bs-toggle="pill" data-bs-target="#copas" type="button">Copas & brindis</button></li>
+  <li class="nav-item"><button class="nav-link btn-outline-gold" data-bs-toggle="pill" data-bs-target="#comida" type="button">Picoteo & recena</button></li>
+ </ul>
+ <div class="tab-content panel p-3 p-lg-4">
+  <div class="tab-pane fade show active" id="cocteles"><div class="menu-intro mb-4"><span class="eyebrow">Creaciones de la casa</span><h2 class="h3 text-oro mb-1">Brebajes para viajeros</h2><p class="small-note mb-0">Cada copa guarda una pequeña historia. ¿Cuál será la tuya?</p></div><div class="row g-4 signature-drinks">
+   <div class="col-md-6"><article class="drink-card drink-supernova"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=90" alt="Cóctel dorado servido en copa"><div class="drink-shade"></div><div class="drink-copy"><span class="drink-class">✦ FIRMA DE LA CASA</span><h3>Supernova <em>de Medianoche</em></h3><p>Ginebra botánica · saúco · lima · cava brut · polvo dorado</p><div class="drink-bottom"><span class="drink-price">11,00 €</span><span class="drink-mark">01 / 04</span></div></div></article></div>
+   <div class="col-md-6"><article class="drink-card drink-luna"><img src="https://images.unsplash.com/photo-1536935338788846bb9981813?auto=format&fit=crop&w=1000&q=90" alt="Cóctel azul de tonos fríos"><div class="drink-shade"></div><div class="drink-copy"><span class="drink-class">✦ DESTELLO CÓSMICO</span><h3>Luna <em>Cuántica</em></h3><p>Vodka cítrico · curaçao azul · hibisco · pomelo rosa</p><div class="drink-bottom"><span class="drink-price">10,50 €</span><span class="drink-mark">02 / 04</span></div></div></article></div>
+   <div class="col-md-6"><article class="drink-card drink-bourbon"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1000&q=90" alt="Vaso de cóctel ámbar sobre una barra"><div class="drink-shade"></div><div class="drink-copy"><span class="drink-class">✦ ESPÍRITU DE FRONTERA</span><h3>Bourbon <em>de la Frontera</em></h3><p>Bourbon · sirope de arce · angostura · piel de naranja</p><div class="drink-bottom"><span class="drink-price">11,50 €</span><span class="drink-mark">03 / 04</span></div></div></article></div>
+   <div class="col-md-6"><article class="drink-card drink-brisa"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1000&q=90" alt="Bebida tropical fresca con fruta"><div class="drink-shade"></div><div class="drink-copy"><span class="drink-class">✦ CERO GRADOS · 0,0%</span><h3>Brisa <em>de Lumbre</em></h3><p>Maracuyá · mango · hierbabuena · ginger beer</p><div class="drink-bottom"><span class="drink-price">8,00 €</span><span class="drink-mark">04 / 04</span></div></div></article></div>
+  </div></div>
+  <div class="tab-pane fade" id="copas"><div class="menu-intro mb-3"><span class="eyebrow">Los clásicos</span><h2 class="h3 text-oro">La ronda de siempre</h2></div><div class="row g-4">
+   <div class="col-lg-6"><div class="menu-item"><div><strong class="text-oro">Combinados clásicos</strong><p>Ginebra, ron añejo, vodka o whisky, servidos en copa de balón.</p></div><span class="price">9,00 €</span></div></div>
+   <div class="col-lg-6"><div class="menu-item"><div><strong class="text-hielo">Botella Brut Reserva</strong><p>En cubitera, con hielo y copas para compartir.</p></div><span class="price">65,00 €</span></div></div>
+  </div></div>
+  <div class="tab-pane fade" id="comida"><div class="menu-intro mb-3"><span class="eyebrow">Para compartir</span><h2 class="h3 text-oro">Algo junto al fuego</h2></div><div class="row g-4">
+   <div class="col-lg-6"><div class="menu-item"><div><strong class="text-oro">Tabla del Forajido</strong><p>Queso curado, lomo ibérico, picos camperos y frutos secos.</p></div><span class="price">15,00 €</span></div></div>
+   <div class="col-lg-6"><div class="menu-item"><div><strong class="text-hielo">Recena del explorador</strong><p>Chocolate caliente con churros y mini bocados salados. Gratis en Nochevieja.</p></div><span class="price">Incluida</span></div></div>
+  </div></div>
+ </div>
+ <div class="accordion mt-4" id="alergenos"><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#alergenosInfo">Alergias y opciones sin alcohol</button></h2><div id="alergenosInfo" class="accordion-collapse collapse show" data-bs-parent="#alergenos"><div class="accordion-body small-note">Disponemos de alternativas 0,0% y refrescos sin azúcar. Si tienes alguna alergia alimentaria, avisa al equipo antes de pedir para que podamos informarte de los ingredientes.</div></div></div></div>
+</main>
+
+
+<!-- Acceso secundario a la cuenta atrás -->
+<div class="floating-tools" aria-label="Herramientas de la cantina">
+ <section class="countdown-widget" id="countdownWidget" aria-label="Cuenta atrás de Nochevieja">
+  <div class="saloon-gate" id="saloonGate">
+   <div class="gate-title"><i class="bi bi-fire me-1"></i> EL RELOJ DEL SALOON</div>
+   <p class="gate-hint">Abre las puertas para descubrir cuánto queda.</p>
+   <button class="saloon-doors" id="openCountdown" type="button" aria-label="Abrir las puertas del saloon y desbloquear la cuenta atrás">
+    <span class="door door-left"><span class="door-panel"></span><span class="door-handle"></span></span>
+    <span class="door door-right"><span class="door-panel"></span><span class="door-handle"></span></span>
+    <span class="door-star"><i class="bi bi-stars"></i></span>
+   </button>
+  </div>
+  <div class="countdown-content d-none" id="countdownContent" aria-live="polite">
+   <div class="countdown-heading"><span class="eyebrow">Cuenta atrás</span><button type="button" class="countdown-close" id="closeCountdown" aria-label="Volver a cerrar las puertas">×</button></div>
+   <div class="countdown-numbers" id="countdownNumbers">
+    <div><strong id="daysLeft">--</strong><span>DÍAS</span></div>
+    <div><strong id="hoursLeft">--</strong><span>HORAS</span></div>
+    <div><strong id="minutesLeft">--</strong><span>MIN</span></div>
+    <div><strong id="secondsLeft">--</strong><span>SEG</span></div>
+   </div>
+   <p class="countdown-foot mb-0" id="countdownMessage">Hasta que se encienda la última hoguera</p>
+  </div>
+ </section>
+</div>
+
+
+<footer class="py-4 mt-5">
+ <div class="container text-center">
+  <div class="text-oro fw-bold mb-2">LA ÚLTIMA HOGUERA</div>
+  <p class="small mb-2">Cantina Orbital & Refugio de Frontera · Calle del Pez, 24 · Malasaña, Madrid</p>
+  <div class="mb-3"><a href="index.html">Inicio</a><a href="garito.html">El garito</a><a href="carta.html">Carta</a><a href="nochevieja.html">Nochevieja</a><a href="reservas.html">Reservas</a></div>
+  <small>Un lugar para perderse un rato y encontrar buena compañía. · +18</small>
+ </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body></html>
