@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Última Hoguera | El Garito</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-vacio: #080a10;
+      --bg-casco: rgba(19, 24, 36, 0.92);
+      --bg-cantina: rgba(28, 20, 18, 0.94);
+      --brasa: #e86f2c;
+      --ambar: #f59e0b;
+      --cuantico: #38bdf8;
+      --pergamino: #f4efe6;
+    }
+    body {
+      background: linear-gradient(180deg, rgba(8, 10, 16, 0.85) 0%, rgba(16, 12, 10, 0.94) 100%),
+                  url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1600&q=80') center/cover fixed;
+      color: var(--pergamino);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    h1, h2, h3, h4, h5, .navbar-brand { font-family: 'Cinzel', serif; letter-spacing: 0.05em; }
+    .font-mono-num { font-family: 'JetBrains Mono', monospace; }
+    .bg-casco { background-color: var(--bg-casco); }
+    .bg-cantina { background-color: var(--bg-cantina); }
+    .text-brasa { color: var(--brasa) !important; }
+    .text-ambar { color: var(--ambar) !important; }
+    .text-cuantico { color: var(--cuantico) !important; }
+    .border-brasa { border-color: var(--brasa) !important; }
+    .border-cuantico { border-color: var(--cuantico) !important; }
+    .btn-brasa { background: linear-gradient(135deg, var(--brasa), var(--ambar)); color: #080a10; font-weight: 700; border: none; }
+    .btn-brasa:hover { filter: brightness(1.08); color: #080a10; }
+    .tarjeta-bitacora { border-left: 4px solid var(--brasa) !important; border-radius: 4px 18px 4px 18px !important; }
+    .tarjeta-estelar { border-right: 4px solid var(--cuantico) !important; border-radius: 18px 4px 18px 4px !important; }
+    .cartel-wanted {
+      background-color: #e8dcc5;
+      color: #231915;
+      border: 4px double #5c3a21;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      transform: rotate(1deg);
+    }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- NAVBAR COMÚN -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-casco border-bottom border-brasa sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-brasa" href="index.html">
+        <i class="bi bi-fire me-2 text-cuantico"></i>LA ÚLTIMA HOGUERA
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active text-brasa fw-bold" href="garito.html">El Garito</a></li>
+          <li class="nav-item"><a class="nav-link" href="carta.html">Carta & Cócteles</a></li>
+          <li class="nav-item"><a class="nav-link" href="nochevieja.html">Fiesta Nochevieja</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-brasa btn-sm mt-1 mt-lg-0" href="reservas.html"><i class="bi bi-ticket-perforated me-1"></i>Reservar Sitio</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5 flex-grow-1">
+    <div class="row align-items-center g-4 mb-5">
+      <div class="col-lg-8">
+        <span class="badge bg-cantina text-cuantico border border-cuantico mb-2">PUESTO DE AVANZADA · CALLE DEL PEZ, 24</span>
+        <h1 class="display-4 fw-bold text-brasa">Donde la Madera Se Funde con el Cosmos</h1>
+        <p class="lead">
+          Fundado como refugio para viajeros nocturnos en el corazón de Malasaña, nuestro local mezcla vigas de roble, lámparas de latón y un techo abovedado con constelaciones proyectadas.
+        </p>
+        <div class="row g-3 mt-2">
+          <div class="col-sm-4">
+            <div class="p-3 bg-casco rounded border border-secondary">
+              <i class="bi bi-music-note-beamed text-cuantico fs-4"></i>
+              <h6 class="text-ambar mt-2 mb-1">Sonido Envolvente</h6>
+              <small class="text-light opacity-75">Acústica calibrada para hablar sin gritar.</small>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="p-3 bg-casco rounded border border-secondary">
+              <i class="bi bi-shield-lock text-brasa fs-4"></i>
+              <h6 class="text-ambar mt-2 mb-1">Guardarropa Vigilado</h6>
+              <small class="text-light opacity-75">Deja tu abrigo seguro toda la noche.</small>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="p-3 bg-casco rounded border border-secondary">
+              <i class="bi bi-people text-cuantico fs-4"></i>
+              <h6 class="text-ambar mt-2 mb-1">Ambiente Cercano</h6>
+              <small class="text-light opacity-75">Gente de 22 a 45 años con buen rollo.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARTEL ESTILO RDR2 -->
+      <div class="col-lg-4">
+        <div class="p-4 rounded cartel-wanted text-center">
+          <div class="border-bottom border-dark pb-2 mb-2">
+            <h3 class="fw-bold mb-0" style="letter-spacing:0.15em;">SE BUSCA</h3>
+            <small class="fw-bold text-uppercase">Tripulación para la Noche del 31</small>
+          </div>
+          <i class="bi bi-stars display-4 my-2 d-block"></i>
+          <p class="small fw-bold mb-2">
+            Se buscan forajidos, astronautas y noctámbulos dispuestos a despedir el año junto a La Última Hoguera.
+          </p>
+          <div class="p-2 border border-dark rounded bg-light bg-opacity-50 mb-3">
+            <span class="small d-block text-uppercase">Recompensa</span>
+            <strong class="fs-5 font-mono-num">12 UVAS + BRINDIS</strong>
+          </div>
+          <a href="reservas.html" class="btn btn-dark btn-sm w-100 fw-bold">RECLAMAR PUESTO</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- RINCONES DEL LOCAL CON BOTÓN DE INSPECCIÓN (MODAL) -->
+    <h2 class="text-brasa fw-bold mb-4"><i class="bi bi-map me-2 text-cuantico"></i>Plano de Sectores del Local</h2>
+    <div class="row g-4 mb-5">
+      <div class="col-md-4">
+        <div class="card bg-casco tarjeta-bitacora h-100">
+          <img src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=700&q=80" class="card-img-top" style="height:200px;object-fit:cover;" alt="La Barra">
+          <div class="card-body d-flex flex-column">
+            <h5 class="text-ambar fw-bold">Sector A · La Barra del Fogón</h5>
+            <p class="small flex-grow-1">Doce metros de madera maciza iluminada por lámparas ámbar. El punto de encuentro principal.</p>
+            <button class="btn btn-outline-warning btn-sm" data-bs-toggle="modal" data-bs-target="#modalZona" onclick="verSector('La Barra del Fogón', 'Aquí se preparan nuestros cócteles ahumados al momento. Dispone de 4 puntos de servicio rápido para que en Nochevieja nunca tengas que esperar.')">Inspeccionar Sector</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mt-md-4">
+        <div class="card bg-cantina tarjeta-estelar h-100">
+          <img src="https://images.unsplash.com/photo-1575444758702-4a6b9222336e?auto=format&fit=crop&w=700&q=80" class="card-img-top" style="height:200px;object-fit:cover;" alt="El Campamento">
+          <div class="card-body d-flex flex-column">
+            <h5 class="text-cuantico fw-bold">Sector B · El Campamento</h5>
+            <p class="small flex-grow-1">Reservados de cuero y madera con mesas bajas para grupos que quieren su propio campamento base.</p>
+            <button class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#modalZona" onclick="verSector('El Campamento', 'Zona elevada con visibilidad directa a la cabina del DJ y al reloj de medianoche. Ideal para grupos de 4 personas con botella y mesa privada.')">Inspeccionar Sector</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card bg-casco tarjeta-bitacora h-100">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=80" class="card-img-top" style="height:200px;object-fit:cover;" alt="La Órbita">
+          <div class="card-body d-flex flex-column">
+            <h5 class="text-brasa fw-bold">Sector C · La Órbita</h5>
+            <p class="small flex-grow-1">Pista central bajo la cúpula estelar donde suenan los clásicos y los temazos de madrugada.</p>
+            <button class="btn btn-outline-warning btn-sm" data-bs-toggle="modal" data-bs-target="#modalZona" onclick="verSector('La Órbita', 'Equipada con iluminación azul cuántico y flashes dorados sincronizados con las doce campanadas. Suelo antideslizante y ventilación renovada.')">Inspeccionar Sector</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HORARIOS Y MAPA -->
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="p-4 bg-cantina border border-brasa tarjeta-bitacora h-100">
+          <h4 class="text-brasa fw-bold mb-3"><i class="bi bi-clock-history me-2"></i>Horarios y Coordenadas</h4>
+          <table class="table table-dark table-striped small mb-3">
+            <thead>
+              <tr><th>Jornada</th><th>Apertura</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Jueves</td><td>19:00 – 03:00</td></tr>
+              <tr><td>Viernes y Sábado</td><td>19:00 – 03:30</td></tr>
+              <tr class="table-warning text-dark fw-bold"><td>31 Dic (Nochevieja)</td><td>22:00 – 06:00</td></tr>
+            </tbody>
+          </table>
+          <p class="small mb-2"><i class="bi bi-geo-alt-fill text-cuantico me-2"></i><strong>Calle del Pez, 24</strong> · Malasaña, Madrid</p>
+          <p class="small mb-0"><i class="bi bi-train-front-fill text-ambar me-2"></i><strong>Metro cercano:</strong> Noviciado (L2) y Tribunal (L1, L10)</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="p-4 bg-casco border border-cuantico tarjeta-estelar h-100">
+          <h4 class="text-cuantico fw-bold mb-3"><i class="bi bi-compass me-2"></i>Mapa Estelar de Llegada</h4>
+          <div class="ratio ratio-16x9 rounded overflow-hidden border border-secondary">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-3.7085%2C40.4215%2C-3.7025%2C40.4255&layer=mapnik&marker=40.4235%2C-3.7055" title="Mapa Calle del Pez Madrid" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL DE INSPECCIÓN DE SECTOR -->
+  <div class="modal fade" id="modalZona" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-casco text-light border-cuantico">
+        <div class="modal-header border-cuantico">
+          <h5 class="modal-title text-cuantico fw-bold" id="modalZonaTitulo">Sector</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="modalZonaTexto"></div>
+        <div class="modal-footer border-secondary">
+          <button type="button" class="btn btn-outline-light btn-sm" data-bs-dismiss="modal">Cerrar Bitácora</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER COMÚN -->
+  <footer class="bg-casco text-light border-top border-brasa py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-1 text-brasa fw-bold">LA ÚLTIMA HOGUERA · Cantina Orbital & Refugio de Frontera</p>
+      <p class="small text-muted mb-2">Calle del Pez, 24, Madrid · Prohibida la entrada a menores de 18 años.</p>
+      <div>
+        <a href="index.html" class="text-light text-decoration-none mx-2 small">Inicio</a>|
+        <a href="garito.html" class="text-light text-decoration-none mx-2 small">El Garito</a>|
+        <a href="carta.html" class="text-light text-decoration-none mx-2 small">Carta</a>|
+        <a href="nochevieja.html" class="text-light text-decoration-none mx-2 small">Nochevieja</a>|
+        <a href="reservas.html" class="text-light text-decoration-none mx-2 small">Reservas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script>
+    function verSector(titulo, texto) {
+      document.getElementById('modalZonaTitulo').textContent = titulo;
+      document.getElementById('modalZonaTexto').textContent = texto;
+    }
+  </script>
+</body>
+</html>
